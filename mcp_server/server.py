@@ -533,7 +533,11 @@ def get_playlist_tracks(playlist_id: str, limit: int = 100) -> dict:
             "status": "error",
             "message": f"Failed to connect to TIDAL playlist service: {str(e)}"
         }
-    
+
+def main():
+    """Main function to run the MCP server"""
+    mcp.run()
+
 
 @mcp.tool()
 def delete_tidal_playlist(playlist_id: str) -> dict:

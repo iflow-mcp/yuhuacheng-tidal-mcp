@@ -1,5 +1,5 @@
 [project]
-name = "tidal-mcp"
+name = "iflow-mcp_tidal-mcp"
 version = "0.1.0"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -9,6 +9,9 @@ dependencies = [
     "requests>=2.32.3",
     "tidalapi>=0.8.3",
 ]
+
+[project.scripts]
+tidal-mcp = "mcp_server.server:main"
 
 [build-system]
 requires = ["setuptools>=61.0"]
